@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Chủ | Du Lịch Việt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Du Lịch Việt</div>
+            <ul>
+                <li><a href="index.html" class="nav-link">Trang chủ</a></li>
+                <li><a href="about.html" class="nav-link">Giới thiệu</a></li>
+                <li><a href="tours.html" class="nav-link">Tour</a></li>
+                <li><a href="shop.html" class="nav-link">Mua Sắm</a></li>
+                <li><a href="blog.html" class="nav-link">Kinh Nghiệm</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <div class="hero-image" style="background-image: url('anh.jpg');">
+                <div class="hero-content">
+                    <h1 id="typing-text" class="typing-effect"></h1>
+                    <p>Trải nghiệm những hành trình không thể nào quên</p>
+                    <div class="search-container">
+                        <input type="text" id="noiDungTimKiem" placeholder="Nhập địa điểm (vd: Hạ Long)...">
+    
+                        <button type="button" onclick="thucHienTimKiem()">Tìm Kiếm</button>
+                    </div>
+                    <div class="quick-links">
+                        <button class="btn" onclick="window.location.href='tour.html'">Đặt Tour Ngay</button>
+                        <button class="btn" onclick="window.location.href='muasam.html'">Mua Sắm</button>
+                    </div>
+                </div>
+            </div>
+
+            <h2>🔥 Tour Nổi Bật</h2>
+            <div class="tour-list-preview">
+                <div class="tour-card-preview" onclick="window.location.href='tour.html'">
+                    <img src="halong1.jpg" alt="Hạ Long">
+                    <h3>Hạ Long 2N1Đ</h3>
+                    <p>Du thuyền đẳng cấp 5 sao.</p>
+                </div>
+                <div class="tour-card-preview" onclick="window.location.href='tour.html'">
+                    <img src="dalat1.jpg" alt="Đà Lạt">
+                    <h3>Đà Lạt Mộng Mơ</h3>
+                    <p>Săn mây thành phố ngàn hoa.</p>
+                </div>
+                <div class="tour-card-preview" onclick="window.location.href='tour.html'">
+                    <img src="phuquoc1.jpg" alt="Phú Quốc">
+                    <h3>Phú Quốc 3N2Đ</h3>
+                    <p>Thiên đường đảo ngọc.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>&copy; 2025 Địa Điểm Du Lịch Việt - QuynhTTL_VHU</p></footer>
+    <script src="script.js"></script>
+    <script>
+    function thucHienTimKiem() {
+        var tuKhoa = document.getElementById("noiDungTimKiem").value.toLowerCase().trim();
+
+        if (tuKhoa.includes("tour") || tuKhoa.includes("phượt") || tuKhoa.includes("mua") || tuKhoa.includes("vé")) {
+            window.location.href = "tour.html"; 
+        }
+        
+        else if (tuKhoa.includes("hạ long") || tuKhoa.includes("ha long") || tuKhoa.includes("vịnh")) {
+            window.location.href = "gioithieu.html#halong";
+        }
+
+        else if (tuKhoa.includes("huế") || tuKhoa.includes("hue")) {
+            window.location.href = "gioithieu.html#hue";
+        }
+
+        else if (tuKhoa === "") {
+            alert("Bạn vui lòng nhập nội dung cần tìm kiếm!");
+        } else {
+            alert("Chưa tìm thấy thông tin cho từ khóa: " + tuKhoa + ". Bạn thử tìm 'Hạ Long' hoặc 'Tour' xem sao nhé!");
+        }
+    }
+
+    var input = document.getElementById("noiDungTimKiem");
+    input.addEventListener("keypress", function(event) {
+        if (event.key === "Enter") {
+            thucHienTimKiem();
+        }
+    });
+</script>
+</body>
+</html>

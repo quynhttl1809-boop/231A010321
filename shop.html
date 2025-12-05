@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mua Sắm | Du Lịch Việt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Du Lịch Việt</div>
+            <ul>
+                <li><a href="index.html" class="nav-link">Trang chủ</a></li>
+                <li><a href="about.html" class="nav-link">Giới thiệu</a></li>
+                <li><a href="tours.html" class="nav-link">Tour</a></li>
+                <li><a href="shop.html" class="nav-link">Mua Sắm</a></li>
+                <li><a href="blog.html" class="nav-link">Kinh Nghiệm</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="muasam" class="page-section">
+            <h2>🛍️ Cửa Hàng Phượt & Quà Lưu Niệm</h2>
+            <div class="shopping-tabs">
+                <button class="tab-button active" onclick="showShoppingTab('sanpham')">Sản Phẩm</button>
+                <button class="tab-button" onclick="showShoppingTab('giohang')">Giỏ Hàng</button>
+                <button class="tab-button" onclick="showShoppingTab('donhang')">Đơn Hàng</button>
+            </div>
+
+            <div id="sanpham" class="shopping-content active">
+                <div class="product-container">
+                    <div class="product-item">
+                        <img src="sp1.jpg" alt="SP1">
+                        <h3>Balo Leo Núi 50L</h3>
+                        <p>Giá: <strong>450.000 VNĐ</strong></p>
+                        <button class="btn add-to-cart-btn" data-product-id="Balo Leo Núi 50L" data-price="850000">Thêm vào Giỏ</button>
+                        <button class="btn" onclick="openPurchaseForm('Balo Leo Núi 50L', 450000, '20')">Mua Ngay</button>
+                    </div>
+                    <div class="product-item">
+                        <div class="badge-new">Mới</div>
+                        <img src="sp2.jpg" alt="SP2">
+                        <h3>Vali Du Lịch Size 24</h3>
+                        <p>Giá: <strong>950.000 VNĐ</strong></p>
+                        <button class="btn add-to-cart-btn" data-product-id="Vali Du Lịch Size 24" data-price="950000">Thêm vào Giỏ</button>
+                        <button class="btn" onclick="openPurchaseForm('Vali Du Lịch', 950000, '20')">Mua Ngay</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="sp3.jpg" alt="SP3">
+                        <h3>Lều Cắm Trại 4 Người</h3>
+                        <p>Giá: <strong>2.200.000 VNĐ</strong></p>
+                        <button class="btn add-to-cart-btn" data-product-id="Lều Cắm Trại 4 Người" data-price="1200000">Thêm vào Giỏ</button>
+                        <button class="btn" onclick="openPurchaseForm('Lều Cắm Trại', 2200000, '5')">Mua Ngay</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="sp4.jpg" alt="SP4">
+                        <h3>Giày Trekking Chống Nước</h3>
+                        <p>Giá: <strong>1.500.000 VNĐ</strong></p>
+                        <button class="btn add-to-cart-btn" data-product-id="Giày Trekking Chống Nước" data-price="1500000">Thêm vào Giỏ</button>
+                        <button class="btn" onclick="openPurchaseForm('Giày Trekking', 1500000, '20')">Mua Ngay</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="sp5.jpg" alt="SP5">
+                        <h3>Đèn Pin Siêu Sáng</h3>
+                        <p>Giá: <strong>300.000 VNĐ</strong></p>
+                        <button class="btn add-to-cart-btn" data-product-id="Đèn Pin Siêu Sáng" data-price="300000">Thêm vào Giỏ</button>
+                        <button class="btn" onclick="openPurchaseForm('Đèn Pin', 300000, '10')">Mua Ngay</button>
+                    </div>
+                    <div class="product-item">
+                        <div class="badge-new">Mới</div>
+                        <img src="sp6.jpg" alt="SP6">
+                        <h3>Mũ Cói Đi Biển Vintage</h3>
+                        <p>Giá: <strong>250.000 VNĐ</strong></p>
+                        <button class="btn add-to-cart-btn" data-product-id="Mũ Cói Đi Biển Vintage" data-price="150000">Thêm vào Giỏ</button>
+                        <button class="btn" onclick="openPurchaseForm('Mũ Cói Đi Biển', 250000, '40')">Mua Ngay</button>
+                    </div>
+                     <div class="product-item">
+                        <img src="sp7.jpg" alt="SP7">
+                        <h3>Túi Ngủ Du Lịch</h3>
+                        <p>Giá: <strong>450.000 VNĐ</strong></p>
+                        <button class="btn add-to-cart-btn" data-product-id="Túi Ngủ Du Lịch" data-price="450000">Thêm vào Giỏ</button>
+                        <button class="btn" onclick="openPurchaseForm('Túi Ngủ', 450000, '15')">Mua Ngay</button>
+                    </div>
+                     <div class="product-item">
+                        <div class="badge-new">Mới</div>
+                        <img src="sp8.jpg" alt="SP8">
+                        <h3>Áo Khoác Gió 2 Lớp</h3>
+                        <p>Giá: <strong>350.000 VNĐ</strong></p>
+                        <button class="btn add-to-cart-btn" data-product-id="Áo Khoác Gió 2 Lớp" data-price="350000">Thêm vào Giỏ</button>
+                        <button class="btn" onclick="openPurchaseForm('Áo Khoác Gió', 350000, '40')">Mua Ngay</button>
+                    </div>
+                     <div class="product-item">
+                        <img src="sp9.jpg" alt="SP9">
+                        <h3>Bộ Dụng Cụ Vệ Sinh Cá Nhân</h3>
+                        <p>Giá: <strong>150.000 VNĐ</strong></p>
+                        <button class="btn add-to-cart-btn" data-product-id="Bộ Dụng Cụ Vệ Sinh Cá Nhân" data-price="250000">Thêm vào Giỏ</button>
+                        <button class="btn" onclick="openPurchaseForm('Bộ Dụng Cụ', 150000, '20')">Mua Ngay</button>
+                    </div>
+                    <div class="product-item">
+                        <div class="badge-new">Mới</div>
+                        <img src="sp10.jpg" alt="SP10">
+                        <h3>Gối Cổ Chữ U Cao Su Non</h3>
+                        <p>Giá: <strong>120.000 VNĐ</strong></p>
+                        <button class="btn add-to-cart-btn" data-product-id="Gối Cổ Chữ U Cao Su Non" data-price="120000">Thêm vào Giỏ</button>
+                        <button class="btn" onclick="openPurchaseForm('Gối Cổ Chữ U', 120000, '30')">Mua Ngay</button>
+                    </div>
+                    <div class="product-item">
+                        <div class="badge-new">Mới</div>
+                        <img src="sp11.jpg" alt="SP11">
+                        <h3>Gậy Leo Núi</h3>
+                        <p>Giá: <strong>320.000 VNĐ</strong></p>
+                        <button class="btn add-to-cart-btn" data-product-id="Gậy Leo Núi" data-price="120000">Thêm vào Giỏ</button>
+                        <button class="btn" onclick="openPurchaseForm('Gậy Leo Núi', 320000, '20')">Mua Ngay</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="giohang" class="shopping-content">
+                <h3>Giỏ Hàng Của Bạn</h3>
+                <div id="cart-items"></div>
+                <button class="btn checkout-btn" style="margin-top:20px; width:100%">Thanh Toán Tất Cả</button>
+            </div>
+
+            <div id="donhang" class="shopping-content">
+                <h3>Lịch Sử Đơn Hàng</h3>
+                <div id="order-history"></div>
+            </div>
+
+            <div id="purchase-modal" class="modal">
+                <div class="modal-content">
+                    <span class="close-btn" onclick="closePurchaseForm()">&times;</span>
+                    <h3>Thông Tin Thanh Toán</h3>
+                    <p id="product-summary-info" style="color: var(--purple); margin-bottom: 15px;"></p>
+                    <form id="purchase-form">
+                        <input type="hidden" id="purchase-hidden-data">
+                        <input type="text" id="purchase-name" placeholder="Họ tên người nhận" required>
+                        <input type="tel" id="purchase-phone" placeholder="Số điện thoại" required>
+                        <input type="text" id="purchase-address" placeholder="Địa chỉ nhận hàng" required>
+                        <button type="submit" class="btn" style="width:100%">Xác Nhận Mua</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>&copy; 2025 Địa Điểm Du Lịch Việt - QuynhTTL_VHU</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>

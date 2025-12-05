@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Du Lịch | Du Lịch Việt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Du Lịch Việt</div>
+            <ul>
+                <li><a href="index.html" class="nav-link">Trang chủ</a></li>
+                <li><a href="about.html" class="nav-link">Giới thiệu</a></li>
+                <li><a href="tours.html" class="nav-link">Tour</a></li>
+                <li><a href="shop.html" class="nav-link">Mua Sắm</a></li>
+                <li><a href="blog.html" class="nav-link">Kinh Nghiệm</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <h2>✈️ Danh Sách Tour Nổi Bật</h2>
+            <div class="tour-container">
+                
+                <div class="tour-item">
+                    <div class="tour-shine-effect">
+                        <img src="anh9.jpg" alt="Tour Hạ Long">
+                    </div>
+                    <div class="tour-info">
+                        <h3>Hạ Long - Du Thuyền Đẳng Cấp (2N1Đ)</h3>
+                        <p>Giá: <strong>8.000.000 VNĐ</strong> / khách</p>
+                        <p><strong>Combo bao gồm:</strong> Du thuyền 5 sao, Ăn buffet hải sản, Kayak khám phá hang động, Hướng dẫn viên địa phương.</p>
+                        <button class="btn" onclick="openBookingForm('Tour Hạ Long 2N1Đ')">Đặt Tour</button>
+                    </div>
+                </div>
+
+                <div class="tour-item">
+                    <div class="tour-shine-effect">
+                        <img src="anh10.jpg" alt="Tour Sapa">
+                    </div>
+                    <div class="tour-info">
+                        <h3>Sapa - Chinh Phục Fansipan (3N2Đ)</h3>
+                        <p>Giá: <strong>7.500.000 VNĐ</strong> / khách</p>
+                        <p><strong>Combo bao gồm:</strong> Xe giường nằm, Khách sạn 4 sao view núi, Vé cáp treo Fansipan, bữa ăn lẩu cá tầm đặc sản.</p>
+                        <button class="btn" onclick="openBookingForm('Tour Sapa - Fansipan 3N2Đ')">Đặt Tour</button>
+                    </div>
+                </div>
+
+                <div class="tour-item">
+                    <div class="tour-shine-effect">
+                        <img src="anh11.jpg" alt="Tour Đà Lạt">
+                    </div>
+                    <div class="tour-info">
+                        <h3>Đà Lạt - Săn Mây Đại Ngàn (3N2Đ)</h3>
+                        <p>Giá: <strong>5.200.000 VNĐ</strong> / khách</p>
+                        <p><strong>Combo bao gồm:</strong> Vé máy bay, Homestay view đồi thông, Xe máy di chuyển 3 ngày, Tour cắm trại BBQ rừng thông.</p>
+                        <button class="btn" onclick="openBookingForm('Tour Đà Lạt - Săn Mây 3N2Đ')">Đặt Tour</button>
+                    </div>
+                </div>
+                
+                <div class="tour-item">
+                    <div class="tour-shine-effect">
+                        <img src="anh12.jpg" alt="Tour Phú Quốc">
+                    </div>
+                    <div class="tour-info">
+                        <h3>Phú Quốc - Đảo Ngọc Thiên Đường (3N2Đ)</h3>
+                        <p>Giá: <strong>6.800.000 VNĐ</strong> / khách</p>
+                        <p><strong>Combo bao gồm:</strong> Vé máy bay, Resort ven biển, Tour lặn ngắm san hô, Buffet hải sản cao cấp.</p>
+                        <button class="btn" onclick="openBookingForm('Tour Phú Quốc 3N2Đ')">Đặt Tour</button>
+                    </div>
+                </div>
+
+                <div class="tour-item">
+                    <div class="tour-shine-effect">
+                        <img src="anh13.jpg" alt="Tour Hội An">
+                    </div>
+                    <div class="tour-info">
+                        <h3>Đà Nẵng - Phố Cổ Hội An (4N3Đ)</h3>
+                        <p>Giá: <strong>5.500.000 VNĐ</strong> / khách</p>
+                        <p><strong>Combo bao gồm:</strong> Resort 4 sao ven biển, Vé tham quan Rừng Dừa Bảy Mẫu, Show Ký Ức Hội An, Xe đưa đón sân bay.</p>
+                        <button class="btn" onclick="openBookingForm('Tour Đà Nẵng - Hội An 4N3Đ')">Đặt Tour</button>
+                    </div>
+                </div>
+
+                <div class="tour-item">
+                    <div class="tour-shine-effect">
+                        <img src="anh14.jpg" alt="Tour Huế">
+                    </div>
+                    <div class="tour-info">
+                        <h3>Huế - Ngược Dòng Lịch Sử (2N1Đ)</h3>
+                        <p>Giá: <strong>4.990.000 VNĐ</strong> / khách</p>
+                        <p><strong>Combo bao gồm:</strong> Khách sạn trung tâm, Vé tham quan Đại Nội & Lăng Khải Định, Thuyền rồng nghe ca Huế trên sông Hương.</p>
+                        <button class="btn" onclick="openBookingForm('Tour Cung Đình Huế 2N1Đ')">Đặt Tour</button>
+                    </div>
+                </div>
+                
+                <div class="tour-item">
+                    <div class="tour-shine-effect">
+                        <img src="anh15.jpg" alt="Tour Cần Thơ">
+                    </div>
+                    <div class="tour-info">
+                        <h3>Cần Thơ - Miền Tây Sông Nước (3N2Đ)</h3>
+                        <p>Giá: <strong>4.500.000 VNĐ</strong> / khách</p>
+                        <p><strong>Combo bao gồm:</strong> Xe giường nằm, Khách sạn 3 sao, Tham quan Chợ Nổi Cái Răng, Vườn Trái Cây, Thưởng thức Đờn ca tài tử.</p>
+                        <button class="btn" onclick="openBookingForm('Tour Cần Thơ 3N2Đ')">Đặt Tour</button>
+                    </div>
+                </div>
+                
+                <div class="tour-item">
+                    <div class="tour-shine-effect">
+                        <img src="anh16.jpg" alt="Tour Đồng Văn">
+                    </div>
+                    <div class="tour-info">
+                        <h3>Đồng Văn - Cao Nguyên Đá (3N2Đ)</h3>
+                        <p>Giá: <strong>6.800.000 VNĐ</strong> / khách</p>
+                        <p><strong>Combo bao gồm:</strong> Xe ô tô chất lượng cao, Homestay/Khách sạn khu vực Đồng Văn, Chinh phục Cột cờ Lũng Cú, Tham quan Dinh Vua Mèo.</p>
+                        <button class="btn" onclick="openBookingForm('Tour Đồng Văn 3N2Đ')">Đặt Tour</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div id="booking-modal" class="modal">
+                <div class="modal-content">
+                    <span class="close-btn" onclick="closeBookingForm()">&times;</span>
+                    <h3>Đặt Tour: <span id="tour-name-display"></span></h3>
+                    <form id="booking-form">
+                        <input type="text" placeholder="Họ tên khách hàng" required>
+                        <input type="tel" placeholder="Số điện thoại" required>
+                        <input type="email" placeholder="Email liên hệ" required>
+                        <input type="text" placeholder="Địa chỉ" required>
+                        
+                        <label>Ngày khởi hành:</label>
+                        <input type="date" id="booking-date" required>
+
+                        <div style="display: flex; gap: 10px;">
+                            <div style="flex:1">
+                                <label>Người lớn:</label>
+                                <input type="number" min="1" value="1" required>
+                            </div>
+                            <div style="flex:1">
+                                <label>Trẻ em:</label>
+                                <input type="number" min="0" value="0" required>
+                            </div>
+                        </div>
+
+                        <p class="final-price">Vui lòng điền đầy đủ thông tin để nhân viên tư vấn liên hệ báo giá chính xác.</p>
+                        <button type="submit" class="btn" style="width:100%; margin-top:10px;">Hoàn Thành Đặt Vé</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>&copy; 2025 Địa Điểm Du Lịch Việt - QuynhTTL_VHU</p></footer>
+    <script src="script.js"></script>
+    <div id="booking-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeBookingForm()">&times;</span>
+        
+        <h3>Xác Nhận Đặt Tour: <span id="tour-name-display"></span></h3>
+        
+        <form id="booking-form">
+            <input type="text" id="booking-name" placeholder="Họ tên của bạn" required>
+            <input type="tel" id="booking-phone" placeholder="Số điện thoại" required>
+            <input type="email" id="booking-email" placeholder="Địa chỉ Email" required>
+            
+            <textarea id="booking-note" placeholder="Yêu cầu đặc biệt (số lượng khách, ngày khởi hành...)" rows="3"></textarea>
+            
+            <button type="submit" class="btn" style="width: 100%; margin-top: 15px;">Xác Nhận Đặt Tour</button>
+        </form>
+    </div>
+</div>
+</body>
+</html>
